@@ -1,0 +1,20 @@
+{
+  "name": "rentafacilhoy",
+  "version": "0.1.0",
+  "description": "Busca, compara y contacta anuncios de propiedades, autos, servicios, empleos y más en RentaFácilHoy, el marketplace de Latinoamérica.",
+  "author": {
+    "name": "Easy Rent Today LLC",
+    "url": "https://rentafacilhoy.com"
+  },
+  "homepage": "https://rentafacilhoy.com",
+  "keywords": [
+    "rentafacilhoy",
+    "marketplace",
+    "propiedades",
+    "autos",
+    "servicios",
+    "empleos",
+    "latinoamerica"
+  ],
+  "privacyPolicyUrl": "https://rentafacilhoy.com/privacidad"
+}
