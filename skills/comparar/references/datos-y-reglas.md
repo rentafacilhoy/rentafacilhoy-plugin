@@ -1,4 +1,3 @@
-[datos-y-reglas.md](https://github.com/user-attachments/files/36826568/datos-y-reglas.md)
 # Reglas y particularidades de RentaFácilHoy
 
 ## Reglas obligatorias
