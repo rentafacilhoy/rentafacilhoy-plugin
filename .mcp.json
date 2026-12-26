@@ -2,7 +2,7 @@
   "mcpServers": {
     "rentafacilhoy": {
       "type": "http",
-      "url": "https://mcp.rentafacilhoy.com/functions/v1/mcp-server"
+      "url": "https://mcp.rentafacilhoy.com/claude/mcp"
     }
   }
 }
