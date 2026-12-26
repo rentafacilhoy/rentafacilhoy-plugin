@@ -12,7 +12,7 @@ Busca, compara y contacta anuncios de [rentafacilhoy.com](https://rentafacilhoy.
 
 ## Conector
 
-`https://mcp.rentafacilhoy.com/functions/v1/mcp-server`
+`https://mcp.rentafacilhoy.com/claude/mcp`
 
 Buscar y comparar no requiere cuenta. Guardar favoritos y escribir al vendedor requiere iniciar sesión en RentaFácilHoy. No hay claves ni variables que configurar.
 
