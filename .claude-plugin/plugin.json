@@ -1,5 +1,6 @@
 {
   "name": "rentafacilhoy",
+  "displayName": "RentaFácilHoy",
   "version": "0.1.1",
   "description": "Busca, compara y contacta anuncios de propiedades, autos, servicios, empleos y más en RentaFácilHoy, el marketplace de Latinoamérica.",
   "author": {
@@ -16,5 +17,9 @@
     "empleos",
     "latinoamerica"
   ],
-  "privacyPolicyUrl": "https://rentafacilhoy.com/privacidad"
+  "privacyPolicyUrl": "https://rentafacilhoy.com/privacidad",
+  "documentationUrl": "https://rentafacilhoy.com/claude",
+  "supportUrl": "https://rentafacilhoy.com/contacto",
+  "termsOfServiceUrl": "https://rentafacilhoy.com/terminos",
+  "repository": "https://github.com/rentafacilhoy/rentafacilhoy-plugin"
 }
